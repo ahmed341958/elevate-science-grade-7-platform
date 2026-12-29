@@ -1,0 +1,5020 @@
+{
+ "title": "Savvas Elevate Science Grade 7",
+ "questions": [
+  {
+   "id": "g7_q1",
+   "unit": "1st Trimester",
+   "module": "Scientific Method",
+   "lesson": "Scientific Method",
+   "difficulty": "easy",
+   "q": "Which question can be tested by an experiment?",
+   "choices": [
+    "Does light affect plant growth?",
+    "Which flower is prettiest?",
+    "What is the best color?",
+    "Is science fun?"
+   ],
+   "answer": 0,
+   "tip": "It can be measured.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g7_q2",
+   "unit": "1st Trimester",
+   "module": "Scientific Method",
+   "lesson": "Scientific Method",
+   "difficulty": "easy",
+   "q": "What is information collected in an investigation?",
+   "choices": [
+    "Data",
+    "Hypothesis",
+    "Theory",
+    "Opinion"
+   ],
+   "answer": 0,
+   "tip": "Record it carefully.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g7_q3",
+   "unit": "1st Trimester",
+   "module": "Scientific Method",
+   "lesson": "Scientific Method",
+   "difficulty": "medium",
+   "q": "Which variable is measured as the outcome?",
+   "choices": [
+    "Dependent",
+    "Independent",
+    "Constant",
+    "Control"
+   ],
+   "answer": 0,
+   "tip": "It depends on the change.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g7_q4",
+   "unit": "1st Trimester",
+   "module": "Scientific Method",
+   "lesson": "Scientific Method",
+   "difficulty": "medium",
+   "q": "What is an inference?",
+   "choices": [
+    "A conclusion based on evidence",
+    "A direct measurement",
+    "A wild guess",
+    "A lab rule"
+   ],
+   "answer": 0,
+   "tip": "Observe, then reason.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g7_q5",
+   "unit": "1st Trimester",
+   "module": "Scientific Method",
+   "lesson": "Scientific Method",
+   "difficulty": "hard",
+   "q": "Why should others be able to repeat your procedure?",
+   "choices": [
+    "To check the results",
+    "To hide errors",
+    "To avoid data",
+    "To change the facts"
+   ],
+   "answer": 0,
+   "tip": "Repeatable work builds trust.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g7_q6",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L1: Body Organization",
+   "difficulty": "easy",
+   "q": "What is the basic unit of the body?",
+   "choices": [
+    "Cell",
+    "Organ",
+    "Tissue",
+    "System"
+   ],
+   "answer": 0,
+   "tip": "The smallest living part.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q7",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L1: Body Organization",
+   "difficulty": "easy",
+   "q": "Similar cells working together form what?",
+   "choices": [
+    "Tissue",
+    "Organism",
+    "Atom",
+    "Organ system"
+   ],
+   "answer": 0,
+   "tip": "Muscle is an example.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q8",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L1: Body Organization",
+   "difficulty": "medium",
+   "q": "Which is an organ?",
+   "choices": [
+    "Heart",
+    "Blood cell",
+    "Nerve tissue",
+    "Digestive system"
+   ],
+   "answer": 0,
+   "tip": "It has several tissues.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q9",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L1: Body Organization",
+   "difficulty": "medium",
+   "q": "Which order goes from simplest to most complex?",
+   "choices": [
+    "Cell, tissue, organ, system",
+    "Organ, cell, system, tissue",
+    "Tissue, cell, organ, system",
+    "System, organ, tissue, cell"
+   ],
+   "answer": 0,
+   "tip": "Start small.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q10",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L1: Body Organization",
+   "difficulty": "hard",
+   "q": "Which tissue covers and protects surfaces?",
+   "choices": [
+    "Epithelial",
+    "Muscle",
+    "Nervous",
+    "Connective"
+   ],
+   "answer": 0,
+   "tip": "Your outer skin has it.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q11",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L2: Systems Interacting",
+   "difficulty": "easy",
+   "q": "Which two systems work together to move your body?",
+   "choices": [
+    "Muscular and skeletal",
+    "Digestive and urinary",
+    "Nervous and excretory only",
+    "Immune and reproductive"
+   ],
+   "answer": 0,
+   "tip": "Muscles pull bones.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q12",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L2: Systems Interacting",
+   "difficulty": "easy",
+   "q": "Which system carries oxygen to muscles?",
+   "choices": [
+    "Circulatory",
+    "Skeletal",
+    "Digestive",
+    "Urinary"
+   ],
+   "answer": 0,
+   "tip": "Blood moves it.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q13",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L2: Systems Interacting",
+   "difficulty": "medium",
+   "q": "Which system sends signals to muscles?",
+   "choices": [
+    "Nervous",
+    "Respiratory",
+    "Digestive",
+    "Skeletal"
+   ],
+   "answer": 0,
+   "tip": "Brain and nerves.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q14",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L2: Systems Interacting",
+   "difficulty": "medium",
+   "q": "Which systems exchange gases between air and blood?",
+   "choices": [
+    "Respiratory and circulatory",
+    "Skeletal and muscular",
+    "Digestive and nervous",
+    "Urinary and immune"
+   ],
+   "answer": 0,
+   "tip": "It happens in the lungs.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q15",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L2: Systems Interacting",
+   "difficulty": "hard",
+   "q": "During exercise, why do breathing and heart rate rise?",
+   "choices": [
+    "Cells need oxygen delivered faster",
+    "Bones need more air",
+    "Digestion needs to stop growth",
+    "The brain stops working"
+   ],
+   "answer": 0,
+   "tip": "Systems cooperate.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q16",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L3: Supplying Energy",
+   "difficulty": "easy",
+   "q": "Which system breaks down food?",
+   "choices": [
+    "Digestive",
+    "Nervous",
+    "Skeletal",
+    "Immune"
+   ],
+   "answer": 0,
+   "tip": "It starts in the mouth.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q17",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L3: Supplying Energy",
+   "difficulty": "easy",
+   "q": "Which nutrient is the body's main quick energy source?",
+   "choices": [
+    "Carbohydrates",
+    "Water",
+    "Vitamins",
+    "Minerals"
+   ],
+   "answer": 0,
+   "tip": "Bread and fruit.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q18",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L3: Supplying Energy",
+   "difficulty": "medium",
+   "q": "What do enzymes do in digestion?",
+   "choices": [
+    "Speed up food breakdown",
+    "Pump blood",
+    "Carry air",
+    "Build bones directly"
+   ],
+   "answer": 0,
+   "tip": "They are helpers.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q19",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L3: Supplying Energy",
+   "difficulty": "medium",
+   "q": "What structures increase absorption in the small intestine?",
+   "choices": [
+    "Villi",
+    "Alveoli",
+    "Nephrons",
+    "Neurons"
+   ],
+   "answer": 0,
+   "tip": "Tiny finger shapes.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q20",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L3: Supplying Energy",
+   "difficulty": "hard",
+   "q": "What do cells use with glucose to release energy?",
+   "choices": [
+    "Oxygen",
+    "Nitrogen",
+    "Carbon dioxide",
+    "Helium"
+   ],
+   "answer": 0,
+   "tip": "Cellular respiration.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q21",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L4: Managing Materials",
+   "difficulty": "easy",
+   "q": "Which organs filter blood to make urine?",
+   "choices": [
+    "Kidneys",
+    "Lungs",
+    "Stomach",
+    "Heart"
+   ],
+   "answer": 0,
+   "tip": "A pair of organs.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q22",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L4: Managing Materials",
+   "difficulty": "easy",
+   "q": "Which blood cells carry oxygen?",
+   "choices": [
+    "Red blood cells",
+    "White blood cells",
+    "Platelets",
+    "Nerve cells"
+   ],
+   "answer": 0,
+   "tip": "They contain hemoglobin.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q23",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L4: Managing Materials",
+   "difficulty": "medium",
+   "q": "Which vessels allow exchange with body cells?",
+   "choices": [
+    "Capillaries",
+    "Arteries",
+    "Veins",
+    "Airways"
+   ],
+   "answer": 0,
+   "tip": "Very thin walls.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q24",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L4: Managing Materials",
+   "difficulty": "medium",
+   "q": "Where does gas exchange happen in the lungs?",
+   "choices": [
+    "Alveoli",
+    "Trachea",
+    "Larynx",
+    "Villi"
+   ],
+   "answer": 0,
+   "tip": "Tiny air sacs.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q25",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L4: Managing Materials",
+   "difficulty": "hard",
+   "q": "Why does urine often get darker when you drink little?",
+   "choices": [
+    "The kidneys save water",
+    "The kidneys stop filtering",
+    "Blood turns to urine",
+    "The lungs add color"
+   ],
+   "answer": 0,
+   "tip": "Less water, more concentrated.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q26",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L5: Controlling Processes",
+   "difficulty": "easy",
+   "q": "Which system uses hormones?",
+   "choices": [
+    "Endocrine",
+    "Skeletal",
+    "Muscular",
+    "Digestive only"
+   ],
+   "answer": 0,
+   "tip": "Glands release them.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q27",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L5: Controlling Processes",
+   "difficulty": "easy",
+   "q": "What is a nerve cell called?",
+   "choices": [
+    "Neuron",
+    "Nephron",
+    "Platelet",
+    "Villus"
+   ],
+   "answer": 0,
+   "tip": "It carries impulses.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q28",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L5: Controlling Processes",
+   "difficulty": "medium",
+   "q": "Which gland is often called the master gland?",
+   "choices": [
+    "Pituitary",
+    "Sweat gland",
+    "Salivary gland",
+    "Tear gland"
+   ],
+   "answer": 0,
+   "tip": "At the base of the brain.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q29",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L5: Controlling Processes",
+   "difficulty": "medium",
+   "q": "Which hormone lowers blood sugar?",
+   "choices": [
+    "Insulin",
+    "Adrenaline",
+    "Growth hormone",
+    "Thyroxine"
+   ],
+   "answer": 0,
+   "tip": "The pancreas makes it.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q30",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L5: Controlling Processes",
+   "difficulty": "hard",
+   "q": "Sweating when hot is an example of what?",
+   "choices": [
+    "Homeostasis",
+    "Digestion",
+    "Reproduction",
+    "Mutation"
+   ],
+   "answer": 0,
+   "tip": "Keeping balance.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q31",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Reproduction and Growth",
+   "lesson": "L1: Patterns of Reproduction",
+   "difficulty": "easy",
+   "q": "How many parents are needed in asexual reproduction?",
+   "choices": [
+    "One",
+    "Two",
+    "Three",
+    "None"
+   ],
+   "answer": 0,
+   "tip": "Think of budding.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q32",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Reproduction and Growth",
+   "lesson": "L1: Patterns of Reproduction",
+   "difficulty": "easy",
+   "q": "What is the union of sperm and egg called?",
+   "choices": [
+    "Fertilization",
+    "Budding",
+    "Pollination",
+    "Germination"
+   ],
+   "answer": 0,
+   "tip": "It forms a zygote.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q33",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Reproduction and Growth",
+   "lesson": "L1: Patterns of Reproduction",
+   "difficulty": "medium",
+   "q": "Which offspring are usually genetically identical to the parent?",
+   "choices": [
+    "Asexual offspring",
+    "Sexual offspring",
+    "All animal offspring",
+    "None"
+   ],
+   "answer": 0,
+   "tip": "No mixing of genes.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q34",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Reproduction and Growth",
+   "lesson": "L1: Patterns of Reproduction",
+   "difficulty": "medium",
+   "q": "What is a benefit of sexual reproduction?",
+   "choices": [
+    "More genetic variety",
+    "Only one parent needed",
+    "Identical offspring",
+    "No gametes needed"
+   ],
+   "answer": 0,
+   "tip": "Variety helps survival.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q35",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Reproduction and Growth",
+   "lesson": "L1: Patterns of Reproduction",
+   "difficulty": "hard",
+   "q": "A gene version that shows even with one copy is what?",
+   "choices": [
+    "Dominant",
+    "Recessive",
+    "Asexual",
+    "Acquired"
+   ],
+   "answer": 0,
+   "tip": "It masks the other.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q36",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Reproduction and Growth",
+   "lesson": "L2: Plant Structures and Reproduction",
+   "difficulty": "easy",
+   "q": "Which flower part makes pollen?",
+   "choices": [
+    "Anther",
+    "Ovary",
+    "Sepal",
+    "Root"
+   ],
+   "answer": 0,
+   "tip": "Part of the stamen.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q37",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Reproduction and Growth",
+   "lesson": "L2: Plant Structures and Reproduction",
+   "difficulty": "easy",
+   "q": "Where do seeds develop?",
+   "choices": [
+    "Ovary",
+    "Anther",
+    "Petal",
+    "Leaf"
+   ],
+   "answer": 0,
+   "tip": "It often becomes fruit.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q38",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Reproduction and Growth",
+   "lesson": "L2: Plant Structures and Reproduction",
+   "difficulty": "medium",
+   "q": "What is moving pollen to the stigma?",
+   "choices": [
+    "Pollination",
+    "Germination",
+    "Photosynthesis",
+    "Budding"
+   ],
+   "answer": 0,
+   "tip": "Bees help.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q39",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Reproduction and Growth",
+   "lesson": "L2: Plant Structures and Reproduction",
+   "difficulty": "medium",
+   "q": "What is a seed beginning to grow called?",
+   "choices": [
+    "Germination",
+    "Fertilization",
+    "Pollination",
+    "Transpiration"
+   ],
+   "answer": 0,
+   "tip": "A young plant sprouts.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q40",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Reproduction and Growth",
+   "lesson": "L2: Plant Structures and Reproduction",
+   "difficulty": "hard",
+   "q": "How do ferns reproduce without seeds?",
+   "choices": [
+    "With spores",
+    "With flowers",
+    "With cones",
+    "With fruit"
+   ],
+   "answer": 0,
+   "tip": "Look under the fronds.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q41",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Reproduction and Growth",
+   "lesson": "L3: Animal Behaviors for Reproduction",
+   "difficulty": "easy",
+   "q": "Why does a peacock spread its tail?",
+   "choices": [
+    "To attract a mate",
+    "To make food",
+    "To fly higher",
+    "To sleep"
+   ],
+   "answer": 0,
+   "tip": "It is a display.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q42",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Reproduction and Growth",
+   "lesson": "L3: Animal Behaviors for Reproduction",
+   "difficulty": "easy",
+   "q": "Which is a way parents care for young?",
+   "choices": [
+    "Guarding the nest",
+    "Ignoring eggs",
+    "Leaving forever",
+    "Eating all food alone"
+   ],
+   "answer": 0,
+   "tip": "It improves survival.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q43",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Reproduction and Growth",
+   "lesson": "L3: Animal Behaviors for Reproduction",
+   "difficulty": "medium",
+   "q": "Why do many birds sing in the breeding season?",
+   "choices": [
+    "To attract mates and claim territory",
+    "To digest food",
+    "To make eggs hatch at once",
+    "To cool the air"
+   ],
+   "answer": 0,
+   "tip": "Songs send messages.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q44",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Reproduction and Growth",
+   "lesson": "L3: Animal Behaviors for Reproduction",
+   "difficulty": "medium",
+   "q": "What is a behavior an animal is born able to do?",
+   "choices": [
+    "Instinct",
+    "Learned skill",
+    "Habit from school",
+    "Mutation"
+   ],
+   "answer": 0,
+   "tip": "No teaching needed.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q45",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Reproduction and Growth",
+   "lesson": "L3: Animal Behaviors for Reproduction",
+   "difficulty": "hard",
+   "q": "Why do some fish lay thousands of eggs?",
+   "choices": [
+    "Few young survive without care",
+    "All eggs always survive",
+    "Eggs are their food supply only",
+    "To warm the water"
+   ],
+   "answer": 0,
+   "tip": "Numbers offset losses.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q46",
+   "unit": "2nd Trimester",
+   "module": "Topic (4): Ecosystems",
+   "lesson": "L1: Living Things and the Environment",
+   "difficulty": "easy",
+   "q": "What are the living parts of an ecosystem called?",
+   "choices": [
+    "Biotic factors",
+    "Abiotic factors",
+    "Minerals",
+    "Climates"
+   ],
+   "answer": 0,
+   "tip": "Bio means life.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q47",
+   "unit": "2nd Trimester",
+   "module": "Topic (4): Ecosystems",
+   "lesson": "L1: Living Things and the Environment",
+   "difficulty": "easy",
+   "q": "Which is abiotic?",
+   "choices": [
+    "Sunlight",
+    "Tree",
+    "Fungus",
+    "Bird"
+   ],
+   "answer": 0,
+   "tip": "Never alive.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q48",
+   "unit": "2nd Trimester",
+   "module": "Topic (4): Ecosystems",
+   "lesson": "L1: Living Things and the Environment",
+   "difficulty": "medium",
+   "q": "What is the place where an organism lives?",
+   "choices": [
+    "Habitat",
+    "Niche only",
+    "Population",
+    "Trait"
+   ],
+   "answer": 0,
+   "tip": "Its home.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q49",
+   "unit": "2nd Trimester",
+   "module": "Topic (4): Ecosystems",
+   "lesson": "L1: Living Things and the Environment",
+   "difficulty": "medium",
+   "q": "All members of one species in an area form what?",
+   "choices": [
+    "A population",
+    "A community",
+    "An ecosystem",
+    "A biome"
+   ],
+   "answer": 0,
+   "tip": "One species only.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q50",
+   "unit": "2nd Trimester",
+   "module": "Topic (4): Ecosystems",
+   "lesson": "L1: Living Things and the Environment",
+   "difficulty": "hard",
+   "q": "All the different populations in an area form what?",
+   "choices": [
+    "A community",
+    "A population",
+    "An organism",
+    "An organ"
+   ],
+   "answer": 0,
+   "tip": "Many species.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q51",
+   "unit": "2nd Trimester",
+   "module": "Topic (4): Ecosystems",
+   "lesson": "L2: Energy Flow in Ecosystems",
+   "difficulty": "easy",
+   "q": "Which organisms make their own food?",
+   "choices": [
+    "Producers",
+    "Consumers",
+    "Decomposers",
+    "Predators"
+   ],
+   "answer": 0,
+   "tip": "Plants and algae.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q52",
+   "unit": "2nd Trimester",
+   "module": "Topic (4): Ecosystems",
+   "lesson": "L2: Energy Flow in Ecosystems",
+   "difficulty": "easy",
+   "q": "What eats only plants?",
+   "choices": [
+    "Herbivore",
+    "Carnivore",
+    "Omnivore",
+    "Decomposer"
+   ],
+   "answer": 0,
+   "tip": "Herb means plant.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q53",
+   "unit": "2nd Trimester",
+   "module": "Topic (4): Ecosystems",
+   "lesson": "L2: Energy Flow in Ecosystems",
+   "difficulty": "medium",
+   "q": "What shows many overlapping food chains?",
+   "choices": [
+    "Food web",
+    "Energy pyramid only",
+    "Life cycle",
+    "Rock cycle"
+   ],
+   "answer": 0,
+   "tip": "Connected paths.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q54",
+   "unit": "2nd Trimester",
+   "module": "Topic (4): Ecosystems",
+   "lesson": "L2: Energy Flow in Ecosystems",
+   "difficulty": "medium",
+   "q": "About how much energy usually passes to the next level?",
+   "choices": [
+    "10 percent",
+    "50 percent",
+    "90 percent",
+    "100 percent"
+   ],
+   "answer": 0,
+   "tip": "Most is used or lost as heat.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q55",
+   "unit": "2nd Trimester",
+   "module": "Topic (4): Ecosystems",
+   "lesson": "L2: Energy Flow in Ecosystems",
+   "difficulty": "hard",
+   "q": "Producers hold 1000 units. About how much reaches secondary consumers?",
+   "choices": [
+    "10 units",
+    "100 units",
+    "500 units",
+    "1000 units"
+   ],
+   "answer": 0,
+   "tip": "Take 10 percent twice.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q56",
+   "unit": "2nd Trimester",
+   "module": "Topic (4): Ecosystems",
+   "lesson": "L3: Cycles of Matter",
+   "difficulty": "easy",
+   "q": "Which process removes carbon dioxide from air?",
+   "choices": [
+    "Photosynthesis",
+    "Respiration",
+    "Combustion",
+    "Decay"
+   ],
+   "answer": 0,
+   "tip": "Plants do it.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q57",
+   "unit": "2nd Trimester",
+   "module": "Topic (4): Ecosystems",
+   "lesson": "L3: Cycles of Matter",
+   "difficulty": "easy",
+   "q": "What is liquid water becoming vapor?",
+   "choices": [
+    "Evaporation",
+    "Condensation",
+    "Precipitation",
+    "Runoff"
+   ],
+   "answer": 0,
+   "tip": "The Sun drives it.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q58",
+   "unit": "2nd Trimester",
+   "module": "Topic (4): Ecosystems",
+   "lesson": "L3: Cycles of Matter",
+   "difficulty": "medium",
+   "q": "Which organisms fix nitrogen from the air?",
+   "choices": [
+    "Certain bacteria",
+    "All animals",
+    "Mushrooms only",
+    "Viruses"
+   ],
+   "answer": 0,
+   "tip": "Often near roots.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q59",
+   "unit": "2nd Trimester",
+   "module": "Topic (4): Ecosystems",
+   "lesson": "L3: Cycles of Matter",
+   "difficulty": "medium",
+   "q": "What returns carbon dioxide to the air?",
+   "choices": [
+    "Respiration",
+    "Photosynthesis",
+    "Freezing",
+    "Deposition"
+   ],
+   "answer": 0,
+   "tip": "You breathe it out.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q60",
+   "unit": "2nd Trimester",
+   "module": "Topic (4): Ecosystems",
+   "lesson": "L3: Cycles of Matter",
+   "difficulty": "hard",
+   "q": "What happens to matter in an ecosystem?",
+   "choices": [
+    "It is recycled",
+    "It is destroyed",
+    "It leaves as sunlight",
+    "It is made from nothing"
+   ],
+   "answer": 0,
+   "tip": "Cycles repeat.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q61",
+   "unit": "2nd Trimester",
+   "module": "Topic (5): Populations, Communities, and Ecosystems",
+   "lesson": "L1: Interactions in Ecosystems",
+   "difficulty": "easy",
+   "q": "What is it called when organisms seek the same limited resource?",
+   "choices": [
+    "Competition",
+    "Mutualism",
+    "Migration",
+    "Succession"
+   ],
+   "answer": 0,
+   "tip": "Both want it.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q62",
+   "unit": "2nd Trimester",
+   "module": "Topic (5): Populations, Communities, and Ecosystems",
+   "lesson": "L1: Interactions in Ecosystems",
+   "difficulty": "easy",
+   "q": "An animal that hunts another is what?",
+   "choices": [
+    "Predator",
+    "Prey",
+    "Producer",
+    "Host"
+   ],
+   "answer": 0,
+   "tip": "The hunter.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q63",
+   "unit": "2nd Trimester",
+   "module": "Topic (5): Populations, Communities, and Ecosystems",
+   "lesson": "L1: Interactions in Ecosystems",
+   "difficulty": "medium",
+   "q": "Which relationship helps both species?",
+   "choices": [
+    "Mutualism",
+    "Parasitism",
+    "Predation",
+    "Competition"
+   ],
+   "answer": 0,
+   "tip": "Bees and flowers.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q64",
+   "unit": "2nd Trimester",
+   "module": "Topic (5): Populations, Communities, and Ecosystems",
+   "lesson": "L1: Interactions in Ecosystems",
+   "difficulty": "medium",
+   "q": "A tick feeding on a dog is an example of what?",
+   "choices": [
+    "Parasitism",
+    "Mutualism",
+    "Commensalism",
+    "Competition"
+   ],
+   "answer": 0,
+   "tip": "One gains, one is harmed.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q65",
+   "unit": "2nd Trimester",
+   "module": "Topic (5): Populations, Communities, and Ecosystems",
+   "lesson": "L1: Interactions in Ecosystems",
+   "difficulty": "hard",
+   "q": "One species benefits and the other is unaffected. What is this?",
+   "choices": [
+    "Commensalism",
+    "Mutualism",
+    "Parasitism",
+    "Predation"
+   ],
+   "answer": 0,
+   "tip": "Barnacles on a whale.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q66",
+   "unit": "3rd Trimester",
+   "module": "Topic (6): Distribution of Natural Resources",
+   "lesson": "L1: Nonrenewable Energy Resources",
+   "difficulty": "easy",
+   "q": "Which is a nonrenewable resource?",
+   "choices": [
+    "Natural gas",
+    "Wind",
+    "Sunlight",
+    "Tides"
+   ],
+   "answer": 0,
+   "tip": "It can run out.",
+   "svg": "landforms"
+  },
+  {
+   "id": "g7_q67",
+   "unit": "3rd Trimester",
+   "module": "Topic (6): Distribution of Natural Resources",
+   "lesson": "L1: Nonrenewable Energy Resources",
+   "difficulty": "easy",
+   "q": "Which are the three main fossil fuels?",
+   "choices": [
+    "Coal, oil, natural gas",
+    "Wind, water, Sun",
+    "Wood, wind, coal",
+    "Uranium, tides, oil"
+   ],
+   "answer": 0,
+   "tip": "Formed from ancient life.",
+   "svg": "landforms"
+  },
+  {
+   "id": "g7_q68",
+   "unit": "3rd Trimester",
+   "module": "Topic (6): Distribution of Natural Resources",
+   "lesson": "L1: Nonrenewable Energy Resources",
+   "difficulty": "medium",
+   "q": "Why are oil deposits unevenly spread?",
+   "choices": [
+    "They formed only under certain conditions",
+    "People buried them",
+    "Wind moved them yesterday",
+    "They form in the air"
+   ],
+   "answer": 0,
+   "tip": "Geologic history matters.",
+   "svg": "landforms"
+  },
+  {
+   "id": "g7_q69",
+   "unit": "3rd Trimester",
+   "module": "Topic (6): Distribution of Natural Resources",
+   "lesson": "L1: Nonrenewable Energy Resources",
+   "difficulty": "medium",
+   "q": "What fuels most nuclear reactors?",
+   "choices": [
+    "Uranium",
+    "Coal",
+    "Oil",
+    "Hydrogen gas in tanks"
+   ],
+   "answer": 0,
+   "tip": "Its atoms split.",
+   "svg": "landforms"
+  },
+  {
+   "id": "g7_q70",
+   "unit": "3rd Trimester",
+   "module": "Topic (6): Distribution of Natural Resources",
+   "lesson": "L1: Nonrenewable Energy Resources",
+   "difficulty": "hard",
+   "q": "What gas from burning fossil fuels adds to global warming?",
+   "choices": [
+    "Carbon dioxide",
+    "Oxygen",
+    "Argon",
+    "Helium"
+   ],
+   "answer": 0,
+   "tip": "A greenhouse gas.",
+   "svg": "landforms"
+  },
+  {
+   "id": "g7_q71",
+   "unit": "3rd Trimester",
+   "module": "Topic (6): Distribution of Natural Resources",
+   "lesson": "L2: Renewable Energy Resources",
+   "difficulty": "easy",
+   "q": "Which is renewable?",
+   "choices": [
+    "Solar",
+    "Coal",
+    "Petroleum",
+    "Uranium"
+   ],
+   "answer": 0,
+   "tip": "It keeps coming.",
+   "svg": "landforms"
+  },
+  {
+   "id": "g7_q72",
+   "unit": "3rd Trimester",
+   "module": "Topic (6): Distribution of Natural Resources",
+   "lesson": "L2: Renewable Energy Resources",
+   "difficulty": "easy",
+   "q": "What turns wind into electricity?",
+   "choices": [
+    "Turbine",
+    "Solar panel",
+    "Reactor",
+    "Furnace"
+   ],
+   "answer": 0,
+   "tip": "Blades spin.",
+   "svg": "landforms"
+  },
+  {
+   "id": "g7_q73",
+   "unit": "3rd Trimester",
+   "module": "Topic (6): Distribution of Natural Resources",
+   "lesson": "L2: Renewable Energy Resources",
+   "difficulty": "medium",
+   "q": "Which energy uses Earth's internal heat?",
+   "choices": [
+    "Geothermal",
+    "Hydroelectric",
+    "Solar",
+    "Biomass"
+   ],
+   "answer": 0,
+   "tip": "Geo means Earth.",
+   "svg": "landforms"
+  },
+  {
+   "id": "g7_q74",
+   "unit": "3rd Trimester",
+   "module": "Topic (6): Distribution of Natural Resources",
+   "lesson": "L2: Renewable Energy Resources",
+   "difficulty": "medium",
+   "q": "Which is biomass fuel?",
+   "choices": [
+    "Wood",
+    "Coal",
+    "Natural gas",
+    "Uranium"
+   ],
+   "answer": 0,
+   "tip": "From recent living things.",
+   "svg": "landforms"
+  },
+  {
+   "id": "g7_q75",
+   "unit": "3rd Trimester",
+   "module": "Topic (6): Distribution of Natural Resources",
+   "lesson": "L2: Renewable Energy Resources",
+   "difficulty": "hard",
+   "q": "Why is a windy open coast good for turbines?",
+   "choices": [
+    "It has steady strong wind",
+    "It has no air",
+    "It has coal below",
+    "Waves make sunlight"
+   ],
+   "answer": 0,
+   "tip": "Location matters.",
+   "svg": "landforms"
+  },
+  {
+   "id": "g7_q76",
+   "unit": "3rd Trimester",
+   "module": "Topic (8): Waves and Electromagnetic Radiation",
+   "lesson": "L1: Wave Properties",
+   "difficulty": "easy",
+   "q": "What do waves transfer?",
+   "choices": [
+    "Energy",
+    "Matter permanently",
+    "Mass only",
+    "Soil"
+   ],
+   "answer": 0,
+   "tip": "The medium does not travel along.",
+   "svg": "sound_describe"
+  },
+  {
+   "id": "g7_q77",
+   "unit": "3rd Trimester",
+   "module": "Topic (8): Waves and Electromagnetic Radiation",
+   "lesson": "L1: Wave Properties",
+   "difficulty": "easy",
+   "q": "What is the height of a wave from rest position?",
+   "choices": [
+    "Amplitude",
+    "Wavelength",
+    "Frequency",
+    "Period"
+   ],
+   "answer": 0,
+   "tip": "Related to energy.",
+   "svg": "sound_describe"
+  },
+  {
+   "id": "g7_q78",
+   "unit": "3rd Trimester",
+   "module": "Topic (8): Waves and Electromagnetic Radiation",
+   "lesson": "L1: Wave Properties",
+   "difficulty": "medium",
+   "q": "What unit measures frequency?",
+   "choices": [
+    "Hertz",
+    "Meter",
+    "Joule",
+    "Newton"
+   ],
+   "answer": 0,
+   "tip": "Waves per second.",
+   "svg": "sound_describe"
+  },
+  {
+   "id": "g7_q79",
+   "unit": "3rd Trimester",
+   "module": "Topic (8): Waves and Electromagnetic Radiation",
+   "lesson": "L1: Wave Properties",
+   "difficulty": "medium",
+   "q": "What is wave speed equal to?",
+   "choices": [
+    "Frequency times wavelength",
+    "Frequency plus wavelength",
+    "Wavelength minus frequency",
+    "Amplitude times mass"
+   ],
+   "answer": 0,
+   "tip": "Multiply.",
+   "svg": "sound_describe"
+  },
+  {
+   "id": "g7_q80",
+   "unit": "3rd Trimester",
+   "module": "Topic (8): Waves and Electromagnetic Radiation",
+   "lesson": "L1: Wave Properties",
+   "difficulty": "hard",
+   "q": "A wave has frequency 5 Hz and wavelength 2 m. What is its speed?",
+   "choices": [
+    "10 m per second",
+    "7 m per second",
+    "3 m per second",
+    "2.5 m per second"
+   ],
+   "answer": 0,
+   "tip": "Multiply them.",
+   "svg": "sound_describe"
+  },
+  {
+   "id": "g7_q81",
+   "unit": "3rd Trimester",
+   "module": "Topic (8): Waves and Electromagnetic Radiation",
+   "lesson": "L2: Wave Interactions",
+   "difficulty": "easy",
+   "q": "What is a wave bouncing off a surface?",
+   "choices": [
+    "Reflection",
+    "Refraction",
+    "Absorption",
+    "Diffraction"
+   ],
+   "answer": 0,
+   "tip": "Like an echo.",
+   "svg": "sound_describe"
+  },
+  {
+   "id": "g7_q82",
+   "unit": "3rd Trimester",
+   "module": "Topic (8): Waves and Electromagnetic Radiation",
+   "lesson": "L2: Wave Interactions",
+   "difficulty": "easy",
+   "q": "What is bending as a wave changes medium at an angle?",
+   "choices": [
+    "Refraction",
+    "Reflection",
+    "Absorption",
+    "Interference"
+   ],
+   "answer": 0,
+   "tip": "Speed changes.",
+   "svg": "sound_describe"
+  },
+  {
+   "id": "g7_q83",
+   "unit": "3rd Trimester",
+   "module": "Topic (8): Waves and Electromagnetic Radiation",
+   "lesson": "L2: Wave Interactions",
+   "difficulty": "medium",
+   "q": "What is a wave spreading around an obstacle?",
+   "choices": [
+    "Diffraction",
+    "Reflection",
+    "Absorption",
+    "Polarization only"
+   ],
+   "answer": 0,
+   "tip": "You hear around corners.",
+   "svg": "sound_describe"
+  },
+  {
+   "id": "g7_q84",
+   "unit": "3rd Trimester",
+   "module": "Topic (8): Waves and Electromagnetic Radiation",
+   "lesson": "L2: Wave Interactions",
+   "difficulty": "medium",
+   "q": "Two crests meet. What happens?",
+   "choices": [
+    "Constructive interference",
+    "Destructive interference",
+    "Absorption",
+    "Refraction"
+   ],
+   "answer": 0,
+   "tip": "They add up.",
+   "svg": "sound_describe"
+  },
+  {
+   "id": "g7_q85",
+   "unit": "3rd Trimester",
+   "module": "Topic (8): Waves and Electromagnetic Radiation",
+   "lesson": "L2: Wave Interactions",
+   "difficulty": "hard",
+   "q": "What happens to wave energy that is absorbed?",
+   "choices": [
+    "It passes into the material",
+    "It vanishes forever",
+    "It all bounces back",
+    "It becomes new matter only"
+   ],
+   "answer": 0,
+   "tip": "Often as heat.",
+   "svg": "sound_describe"
+  },
+  {
+   "id": "g7_q86",
+   "unit": "3rd Trimester",
+   "module": "Topic (8): Waves and Electromagnetic Radiation",
+   "lesson": "L3: Sound Waves",
+   "difficulty": "easy",
+   "q": "Sound is what kind of wave?",
+   "choices": [
+    "Mechanical",
+    "Electromagnetic",
+    "Light",
+    "Radio"
+   ],
+   "answer": 0,
+   "tip": "It needs a medium.",
+   "svg": "sound_describe"
+  },
+  {
+   "id": "g7_q87",
+   "unit": "3rd Trimester",
+   "module": "Topic (8): Waves and Electromagnetic Radiation",
+   "lesson": "L3: Sound Waves",
+   "difficulty": "easy",
+   "q": "Can sound travel through empty space?",
+   "choices": [
+    "No",
+    "Yes, very fast",
+    "Yes, slowly",
+    "Only at night"
+   ],
+   "answer": 0,
+   "tip": "No particles, no sound.",
+   "svg": "sound_describe"
+  },
+  {
+   "id": "g7_q88",
+   "unit": "3rd Trimester",
+   "module": "Topic (8): Waves and Electromagnetic Radiation",
+   "lesson": "L3: Sound Waves",
+   "difficulty": "medium",
+   "q": "What does higher frequency sound like?",
+   "choices": [
+    "Higher pitch",
+    "Lower pitch",
+    "Quieter",
+    "No sound"
+   ],
+   "answer": 0,
+   "tip": "Think of a whistle.",
+   "svg": "sound_describe"
+  },
+  {
+   "id": "g7_q89",
+   "unit": "3rd Trimester",
+   "module": "Topic (8): Waves and Electromagnetic Radiation",
+   "lesson": "L3: Sound Waves",
+   "difficulty": "medium",
+   "q": "In which does sound usually travel fastest?",
+   "choices": [
+    "Steel",
+    "Air",
+    "Water",
+    "Vacuum"
+   ],
+   "answer": 0,
+   "tip": "Particles are tightly linked.",
+   "svg": "sound_describe"
+  },
+  {
+   "id": "g7_q90",
+   "unit": "3rd Trimester",
+   "module": "Topic (8): Waves and Electromagnetic Radiation",
+   "lesson": "L3: Sound Waves",
+   "difficulty": "hard",
+   "q": "A siren approaches you. How does its pitch seem?",
+   "choices": [
+    "Higher",
+    "Lower",
+    "Unchanged",
+    "Silent"
+   ],
+   "answer": 0,
+   "tip": "The Doppler effect.",
+   "svg": "sound_describe"
+  },
+  {
+   "id": "g7_q91",
+   "unit": "3rd Trimester",
+   "module": "Topic (8): Waves and Electromagnetic Radiation",
+   "lesson": "L4: Electromagnetic Waves",
+   "difficulty": "easy",
+   "q": "Which can travel through a vacuum?",
+   "choices": [
+    "Light",
+    "Sound",
+    "Water waves",
+    "Seismic waves"
+   ],
+   "answer": 0,
+   "tip": "Sunlight reaches us.",
+   "svg": "sound_describe"
+  },
+  {
+   "id": "g7_q92",
+   "unit": "3rd Trimester",
+   "module": "Topic (8): Waves and Electromagnetic Radiation",
+   "lesson": "L4: Electromagnetic Waves",
+   "difficulty": "easy",
+   "q": "Which has the longest wavelength?",
+   "choices": [
+    "Radio waves",
+    "Visible light",
+    "X-rays",
+    "Gamma rays"
+   ],
+   "answer": 0,
+   "tip": "Used for broadcasting.",
+   "svg": "sound_describe"
+  },
+  {
+   "id": "g7_q93",
+   "unit": "3rd Trimester",
+   "module": "Topic (8): Waves and Electromagnetic Radiation",
+   "lesson": "L4: Electromagnetic Waves",
+   "difficulty": "medium",
+   "q": "Which has the highest frequency?",
+   "choices": [
+    "Gamma rays",
+    "Radio waves",
+    "Microwaves",
+    "Infrared"
+   ],
+   "answer": 0,
+   "tip": "Most energetic.",
+   "svg": "sound_describe"
+  },
+  {
+   "id": "g7_q94",
+   "unit": "3rd Trimester",
+   "module": "Topic (8): Waves and Electromagnetic Radiation",
+   "lesson": "L4: Electromagnetic Waves",
+   "difficulty": "medium",
+   "q": "Which radiation causes sunburn?",
+   "choices": [
+    "Ultraviolet",
+    "Radio",
+    "Infrared",
+    "Microwave"
+   ],
+   "answer": 0,
+   "tip": "Beyond violet.",
+   "svg": "sound_describe"
+  },
+  {
+   "id": "g7_q95",
+   "unit": "3rd Trimester",
+   "module": "Topic (8): Waves and Electromagnetic Radiation",
+   "lesson": "L4: Electromagnetic Waves",
+   "difficulty": "hard",
+   "q": "Which are used to image bones?",
+   "choices": [
+    "X-rays",
+    "Radio waves",
+    "Sound only",
+    "Infrared"
+   ],
+   "answer": 0,
+   "tip": "They pass through soft tissue.",
+   "svg": "sound_describe"
+  },
+  {
+   "id": "g7_q96",
+   "unit": "3rd Trimester",
+   "module": "Topic (8): Waves and Electromagnetic Radiation",
+   "lesson": "L5: Light",
+   "difficulty": "easy",
+   "q": "Which color has the longest visible wavelength?",
+   "choices": [
+    "Red",
+    "Violet",
+    "Blue",
+    "Green"
+   ],
+   "answer": 0,
+   "tip": "Top of a rainbow.",
+   "svg": "sound_describe"
+  },
+  {
+   "id": "g7_q97",
+   "unit": "3rd Trimester",
+   "module": "Topic (8): Waves and Electromagnetic Radiation",
+   "lesson": "L5: Light",
+   "difficulty": "easy",
+   "q": "What is a material that lets light pass clearly?",
+   "choices": [
+    "Transparent",
+    "Opaque",
+    "Translucent",
+    "Reflective"
+   ],
+   "answer": 0,
+   "tip": "Like a clean window.",
+   "svg": "sound_describe"
+  },
+  {
+   "id": "g7_q98",
+   "unit": "3rd Trimester",
+   "module": "Topic (8): Waves and Electromagnetic Radiation",
+   "lesson": "L5: Light",
+   "difficulty": "medium",
+   "q": "Why does an apple look red?",
+   "choices": [
+    "It reflects red light",
+    "It absorbs red light",
+    "It makes red sound",
+    "It bends all light away"
+   ],
+   "answer": 0,
+   "tip": "You see reflected light.",
+   "svg": "sound_describe"
+  },
+  {
+   "id": "g7_q99",
+   "unit": "3rd Trimester",
+   "module": "Topic (8): Waves and Electromagnetic Radiation",
+   "lesson": "L5: Light",
+   "difficulty": "medium",
+   "q": "Which lens is thicker in the middle?",
+   "choices": [
+    "Convex",
+    "Concave",
+    "Flat",
+    "Plane mirror"
+   ],
+   "answer": 0,
+   "tip": "It can focus light.",
+   "svg": "sound_describe"
+  },
+  {
+   "id": "g7_q100",
+   "unit": "3rd Trimester",
+   "module": "Topic (8): Waves and Electromagnetic Radiation",
+   "lesson": "L5: Light",
+   "difficulty": "hard",
+   "q": "What are the primary colors of light?",
+   "choices": [
+    "Red, green, blue",
+    "Red, yellow, blue",
+    "Cyan, black, white",
+    "Orange, green, purple"
+   ],
+   "answer": 0,
+   "tip": "Screens use them.",
+   "svg": "sound_describe"
+  },
+  {
+   "id": "g7_q101",
+   "unit": "1st Trimester",
+   "module": "Scientific Method",
+   "lesson": "Scientific Method",
+   "difficulty": "easy",
+   "q": "What do we use our senses to make?",
+   "choices": [
+    "Observations",
+    "Laws",
+    "Theories",
+    "Controls"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g7_q102",
+   "unit": "1st Trimester",
+   "module": "Scientific Method",
+   "lesson": "Scientific Method",
+   "difficulty": "easy",
+   "q": "Which tool measures temperature?",
+   "choices": [
+    "Thermometer",
+    "Balance",
+    "Ruler",
+    "Stopwatch"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g7_q103",
+   "unit": "1st Trimester",
+   "module": "Scientific Method",
+   "lesson": "Scientific Method",
+   "difficulty": "easy",
+   "q": "What is the SI base unit of length?",
+   "choices": [
+    "Meter",
+    "Gram",
+    "Liter",
+    "Second"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g7_q104",
+   "unit": "1st Trimester",
+   "module": "Scientific Method",
+   "lesson": "Scientific Method",
+   "difficulty": "easy",
+   "q": "Which tool measures liquid volume?",
+   "choices": [
+    "Graduated cylinder",
+    "Balance",
+    "Compass",
+    "Thermometer"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g7_q105",
+   "unit": "1st Trimester",
+   "module": "Scientific Method",
+   "lesson": "Scientific Method",
+   "difficulty": "easy",
+   "q": "What should you wear to protect your eyes?",
+   "choices": [
+    "Safety goggles",
+    "Sandals",
+    "Headphones",
+    "A hat"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g7_q106",
+   "unit": "1st Trimester",
+   "module": "Scientific Method",
+   "lesson": "Scientific Method",
+   "difficulty": "medium",
+   "q": "What is a variable?",
+   "choices": [
+    "A factor that can change",
+    "A fixed law",
+    "A final answer",
+    "A lab tool"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g7_q107",
+   "unit": "1st Trimester",
+   "module": "Scientific Method",
+   "lesson": "Scientific Method",
+   "difficulty": "medium",
+   "q": "What are constants in an experiment?",
+   "choices": [
+    "Factors kept the same",
+    "Factors changed on purpose",
+    "Measured outcomes",
+    "Errors"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g7_q108",
+   "unit": "1st Trimester",
+   "module": "Scientific Method",
+   "lesson": "Scientific Method",
+   "difficulty": "medium",
+   "q": "Which is a qualitative observation?",
+   "choices": [
+    "The liquid is blue",
+    "The liquid is 20 mL",
+    "The mass is 5 g",
+    "It took 8 s"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g7_q109",
+   "unit": "1st Trimester",
+   "module": "Scientific Method",
+   "lesson": "Scientific Method",
+   "difficulty": "medium",
+   "q": "What does a conclusion do?",
+   "choices": [
+    "States what the evidence shows",
+    "Lists materials",
+    "Asks the first question",
+    "Names the tools"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g7_q110",
+   "unit": "1st Trimester",
+   "module": "Scientific Method",
+   "lesson": "Scientific Method",
+   "difficulty": "medium",
+   "q": "How do you find the mean of values?",
+   "choices": [
+    "Add them and divide by their number",
+    "Pick the largest",
+    "Pick the middle one",
+    "Subtract smallest from largest"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g7_q111",
+   "unit": "1st Trimester",
+   "module": "Scientific Method",
+   "lesson": "Scientific Method",
+   "difficulty": "hard",
+   "q": "What is the mean of 4, 6 and 11?",
+   "choices": [
+    "7",
+    "6",
+    "21",
+    "11"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g7_q112",
+   "unit": "1st Trimester",
+   "module": "Scientific Method",
+   "lesson": "Scientific Method",
+   "difficulty": "hard",
+   "q": "On which axis is the independent variable usually graphed?",
+   "choices": [
+    "Horizontal",
+    "Vertical",
+    "Neither",
+    "In the title"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g7_q113",
+   "unit": "1st Trimester",
+   "module": "Scientific Method",
+   "lesson": "Scientific Method",
+   "difficulty": "hard",
+   "q": "What can a scientific model do?",
+   "choices": [
+    "Represent something hard to study directly",
+    "Replace all evidence",
+    "Never be changed",
+    "Prove every idea"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g7_q114",
+   "unit": "1st Trimester",
+   "module": "Scientific Method",
+   "lesson": "Scientific Method",
+   "difficulty": "hard",
+   "q": "One result is far from all the others. What should you do?",
+   "choices": [
+    "Record it and investigate",
+    "Erase it silently",
+    "Copy it to all trials",
+    "Stop using data"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g7_q115",
+   "unit": "1st Trimester",
+   "module": "Scientific Method",
+   "lesson": "Scientific Method",
+   "difficulty": "hard",
+   "q": "Two things rise together. What does this alone show?",
+   "choices": [
+    "They are correlated",
+    "One surely causes the other",
+    "Neither was measured",
+    "They are identical"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g7_q116",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L1: Body Organization",
+   "difficulty": "easy",
+   "q": "What do muscle cells mainly do?",
+   "choices": [
+    "Contract",
+    "Make urine",
+    "Carry oxygen",
+    "Form teeth"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q117",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L1: Body Organization",
+   "difficulty": "easy",
+   "q": "Which is an organ system?",
+   "choices": [
+    "Digestive system",
+    "Stomach",
+    "Red blood cell",
+    "Muscle tissue"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q118",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L1: Body Organization",
+   "difficulty": "easy",
+   "q": "Which part of a cell controls its activities?",
+   "choices": [
+    "Nucleus",
+    "Cell membrane",
+    "Cytoplasm",
+    "Vacuole"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q119",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L1: Body Organization",
+   "difficulty": "easy",
+   "q": "Which tissue carries signals?",
+   "choices": [
+    "Nervous",
+    "Muscle",
+    "Connective",
+    "Epithelial"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q120",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L1: Body Organization",
+   "difficulty": "easy",
+   "q": "Which is a cell?",
+   "choices": [
+    "Neuron",
+    "Liver",
+    "Skin as a whole",
+    "Circulatory system"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q121",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L1: Body Organization",
+   "difficulty": "medium",
+   "q": "Which tissue type is bone?",
+   "choices": [
+    "Connective",
+    "Muscle",
+    "Nervous",
+    "Epithelial"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q122",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L1: Body Organization",
+   "difficulty": "medium",
+   "q": "What surrounds a cell and controls what enters?",
+   "choices": [
+    "Cell membrane",
+    "Nucleus",
+    "Ribosome",
+    "Chromosome"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q123",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L1: Body Organization",
+   "difficulty": "medium",
+   "q": "What is a group of organs working together?",
+   "choices": [
+    "Organ system",
+    "Tissue",
+    "Cell",
+    "Organelle"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q124",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L1: Body Organization",
+   "difficulty": "medium",
+   "q": "Which muscle is found in the heart?",
+   "choices": [
+    "Cardiac",
+    "Skeletal",
+    "Smooth",
+    "Voluntary"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q125",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L1: Body Organization",
+   "difficulty": "medium",
+   "q": "Which organelle releases energy from food?",
+   "choices": [
+    "Mitochondrion",
+    "Nucleus",
+    "Vacuole",
+    "Ribosome"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q126",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L1: Body Organization",
+   "difficulty": "hard",
+   "q": "Which muscle type can you usually control at will?",
+   "choices": [
+    "Skeletal",
+    "Smooth",
+    "Cardiac",
+    "None"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q127",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L1: Body Organization",
+   "difficulty": "hard",
+   "q": "The stomach's churning walls are mainly what tissue?",
+   "choices": [
+    "Muscle",
+    "Nervous",
+    "Bone",
+    "Blood"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q128",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L1: Body Organization",
+   "difficulty": "hard",
+   "q": "Why do nerve cells have long extensions?",
+   "choices": [
+    "To carry signals over distances",
+    "To store fat",
+    "To carry oxygen",
+    "To digest food"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q129",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L1: Body Organization",
+   "difficulty": "hard",
+   "q": "Which organelle makes proteins?",
+   "choices": [
+    "Ribosome",
+    "Vacuole",
+    "Cell membrane",
+    "Centriole"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q130",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L1: Body Organization",
+   "difficulty": "hard",
+   "q": "The heart belongs mainly to which system?",
+   "choices": [
+    "Circulatory",
+    "Digestive",
+    "Endocrine",
+    "Skeletal"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q131",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L2: Systems Interacting",
+   "difficulty": "easy",
+   "q": "Which system includes the brain?",
+   "choices": [
+    "Nervous",
+    "Skeletal",
+    "Digestive",
+    "Urinary"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q132",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L2: Systems Interacting",
+   "difficulty": "easy",
+   "q": "Which system includes the lungs?",
+   "choices": [
+    "Respiratory",
+    "Muscular",
+    "Endocrine",
+    "Digestive"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q133",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L2: Systems Interacting",
+   "difficulty": "easy",
+   "q": "What gives the body its frame?",
+   "choices": [
+    "Skeleton",
+    "Blood",
+    "Skin glands",
+    "Stomach"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q134",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L2: Systems Interacting",
+   "difficulty": "easy",
+   "q": "What carries nutrients around the body?",
+   "choices": [
+    "Blood",
+    "Nerves",
+    "Air",
+    "Bones"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q135",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L2: Systems Interacting",
+   "difficulty": "easy",
+   "q": "What is the body's first barrier against germs?",
+   "choices": [
+    "Skin",
+    "Heart",
+    "Brain",
+    "Bone"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q136",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L2: Systems Interacting",
+   "difficulty": "medium",
+   "q": "Where are red blood cells made?",
+   "choices": [
+    "Bone marrow",
+    "Stomach",
+    "Lungs",
+    "Skin"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q137",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L2: Systems Interacting",
+   "difficulty": "medium",
+   "q": "Which system absorbs nutrients that blood then carries?",
+   "choices": [
+    "Digestive",
+    "Nervous",
+    "Skeletal",
+    "Respiratory"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q138",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L2: Systems Interacting",
+   "difficulty": "medium",
+   "q": "What do tendons connect?",
+   "choices": [
+    "Muscle to bone",
+    "Bone to bone",
+    "Nerve to skin",
+    "Heart to lung"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q139",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L2: Systems Interacting",
+   "difficulty": "medium",
+   "q": "What do ligaments connect?",
+   "choices": [
+    "Bone to bone",
+    "Muscle to bone",
+    "Lung to heart",
+    "Nerve to muscle"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q140",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L2: Systems Interacting",
+   "difficulty": "medium",
+   "q": "Which system returns fluid to the blood and helps fight disease?",
+   "choices": [
+    "Lymphatic",
+    "Skeletal",
+    "Digestive",
+    "Endocrine"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q141",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L2: Systems Interacting",
+   "difficulty": "hard",
+   "q": "When you are cold, what helps produce heat?",
+   "choices": [
+    "Muscles shivering",
+    "Bones growing",
+    "Lungs stopping",
+    "Skin sweating"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q142",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L2: Systems Interacting",
+   "difficulty": "hard",
+   "q": "Which systems work together when you see a ball and catch it?",
+   "choices": [
+    "Nervous and muscular",
+    "Digestive and urinary",
+    "Immune and digestive",
+    "Urinary and endocrine"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q143",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L2: Systems Interacting",
+   "difficulty": "hard",
+   "q": "How do the urinary and circulatory systems interact?",
+   "choices": [
+    "Kidneys filter wastes from blood",
+    "Kidneys pump blood",
+    "Blood digests urine",
+    "Bladder adds oxygen"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q144",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L2: Systems Interacting",
+   "difficulty": "hard",
+   "q": "Damaged ribs would most affect protection of which organs?",
+   "choices": [
+    "Heart and lungs",
+    "Brain and eyes",
+    "Bladder and feet",
+    "Hands and ears"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q145",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L2: Systems Interacting",
+   "difficulty": "hard",
+   "q": "Which system releases adrenaline that speeds the heart?",
+   "choices": [
+    "Endocrine",
+    "Skeletal",
+    "Digestive",
+    "Urinary"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q146",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L3: Supplying Energy",
+   "difficulty": "easy",
+   "q": "Where does chemical digestion of starch begin?",
+   "choices": [
+    "Mouth",
+    "Large intestine",
+    "Esophagus",
+    "Liver"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q147",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L3: Supplying Energy",
+   "difficulty": "easy",
+   "q": "Which tube carries food to the stomach?",
+   "choices": [
+    "Esophagus",
+    "Trachea",
+    "Artery",
+    "Ureter"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q148",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L3: Supplying Energy",
+   "difficulty": "easy",
+   "q": "Which nutrient builds and repairs tissue?",
+   "choices": [
+    "Protein",
+    "Water",
+    "Fiber",
+    "Salt"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q149",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L3: Supplying Energy",
+   "difficulty": "easy",
+   "q": "Which organ makes bile?",
+   "choices": [
+    "Liver",
+    "Stomach",
+    "Heart",
+    "Kidney"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q150",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L3: Supplying Energy",
+   "difficulty": "easy",
+   "q": "What is the body's most abundant substance?",
+   "choices": [
+    "Water",
+    "Protein",
+    "Fat",
+    "Iron"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q151",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L3: Supplying Energy",
+   "difficulty": "medium",
+   "q": "What stores bile?",
+   "choices": [
+    "Gallbladder",
+    "Pancreas",
+    "Appendix",
+    "Bladder"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q152",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L3: Supplying Energy",
+   "difficulty": "medium",
+   "q": "What is the squeezing that moves food along?",
+   "choices": [
+    "Peristalsis",
+    "Diffusion",
+    "Respiration",
+    "Filtration"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q153",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L3: Supplying Energy",
+   "difficulty": "medium",
+   "q": "What does the large intestine mainly absorb?",
+   "choices": [
+    "Water",
+    "Oxygen",
+    "Proteins",
+    "Bile only"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q154",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L3: Supplying Energy",
+   "difficulty": "medium",
+   "q": "Which acid-filled organ starts protein digestion?",
+   "choices": [
+    "Stomach",
+    "Mouth",
+    "Gallbladder",
+    "Colon"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q155",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L3: Supplying Energy",
+   "difficulty": "medium",
+   "q": "Which nutrient stores the most energy per gram?",
+   "choices": [
+    "Fat",
+    "Protein",
+    "Carbohydrate",
+    "Water"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q156",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L3: Supplying Energy",
+   "difficulty": "hard",
+   "q": "What are proteins broken down into?",
+   "choices": [
+    "Amino acids",
+    "Simple sugars",
+    "Fatty acids",
+    "Minerals"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q157",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L3: Supplying Energy",
+   "difficulty": "hard",
+   "q": "What does bile do?",
+   "choices": [
+    "Breaks fat into small droplets",
+    "Digests starch into air",
+    "Makes proteins",
+    "Absorbs water"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q158",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L3: Supplying Energy",
+   "difficulty": "hard",
+   "q": "Which organ releases digestive enzymes into the small intestine?",
+   "choices": [
+    "Pancreas",
+    "Spleen",
+    "Kidney",
+    "Lung"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q159",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L3: Supplying Energy",
+   "difficulty": "hard",
+   "q": "Which are products of cellular respiration?",
+   "choices": [
+    "Carbon dioxide, water and energy",
+    "Oxygen and glucose",
+    "Starch and oxygen",
+    "Bile and protein"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q160",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L3: Supplying Energy",
+   "difficulty": "hard",
+   "q": "Why is most food absorbed in the small intestine?",
+   "choices": [
+    "It has a very large surface area",
+    "It is the shortest tube",
+    "It has no blood vessels",
+    "It stores bile"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q161",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L4: Managing Materials",
+   "difficulty": "easy",
+   "q": "What pumps blood?",
+   "choices": [
+    "Heart",
+    "Liver",
+    "Lungs",
+    "Kidneys"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q162",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L4: Managing Materials",
+   "difficulty": "easy",
+   "q": "What stores urine?",
+   "choices": [
+    "Bladder",
+    "Kidney",
+    "Gallbladder",
+    "Stomach"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q163",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L4: Managing Materials",
+   "difficulty": "easy",
+   "q": "Which blood cells fight disease?",
+   "choices": [
+    "White blood cells",
+    "Red blood cells",
+    "Platelets",
+    "Neurons"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q164",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L4: Managing Materials",
+   "difficulty": "easy",
+   "q": "What helps blood clot?",
+   "choices": [
+    "Platelets",
+    "Red blood cells",
+    "Bile",
+    "Hormones only"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q165",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L4: Managing Materials",
+   "difficulty": "easy",
+   "q": "What gas do you breathe out more than you breathe in?",
+   "choices": [
+    "Carbon dioxide",
+    "Oxygen",
+    "Neon",
+    "Helium"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q166",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L4: Managing Materials",
+   "difficulty": "medium",
+   "q": "What is the liquid part of blood?",
+   "choices": [
+    "Plasma",
+    "Marrow",
+    "Bile",
+    "Lymph node"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q167",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L4: Managing Materials",
+   "difficulty": "medium",
+   "q": "Which vessels return blood to the heart?",
+   "choices": [
+    "Veins",
+    "Arteries",
+    "Airways",
+    "Ureters"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q168",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L4: Managing Materials",
+   "difficulty": "medium",
+   "q": "What is the windpipe called?",
+   "choices": [
+    "Trachea",
+    "Esophagus",
+    "Urethra",
+    "Aorta"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q169",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L4: Managing Materials",
+   "difficulty": "medium",
+   "q": "Which muscle helps you inhale?",
+   "choices": [
+    "Diaphragm",
+    "Biceps",
+    "Cardiac",
+    "Calf"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q170",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L4: Managing Materials",
+   "difficulty": "medium",
+   "q": "What are the filtering units of the kidney?",
+   "choices": [
+    "Nephrons",
+    "Neurons",
+    "Alveoli",
+    "Villi"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q171",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L4: Managing Materials",
+   "difficulty": "hard",
+   "q": "How does oxygen move from alveoli into blood?",
+   "choices": [
+    "Diffusion",
+    "Peristalsis",
+    "Chewing",
+    "Clotting"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q172",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L4: Managing Materials",
+   "difficulty": "hard",
+   "q": "Which side of the heart pumps blood to the lungs?",
+   "choices": [
+    "Right",
+    "Left",
+    "Neither",
+    "The top only"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q173",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L4: Managing Materials",
+   "difficulty": "hard",
+   "q": "When the diaphragm contracts, what happens?",
+   "choices": [
+    "The chest space grows and air enters",
+    "Air is forced out",
+    "The heart stops",
+    "The lungs shrink"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q174",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L4: Managing Materials",
+   "difficulty": "hard",
+   "q": "Which tubes carry urine from kidneys to bladder?",
+   "choices": [
+    "Ureters",
+    "Urethra",
+    "Veins",
+    "Bronchi"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q175",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L4: Managing Materials",
+   "difficulty": "hard",
+   "q": "Why do artery walls need to be thick?",
+   "choices": [
+    "Blood there is under high pressure",
+    "They digest food",
+    "They filter air",
+    "Blood there never moves"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q176",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L5: Controlling Processes",
+   "difficulty": "easy",
+   "q": "Which organs make up the central nervous system?",
+   "choices": [
+    "Brain and spinal cord",
+    "Heart and lungs",
+    "Liver and kidneys",
+    "Skin and muscles"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q177",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L5: Controlling Processes",
+   "difficulty": "easy",
+   "q": "What are chemical messengers in blood?",
+   "choices": [
+    "Hormones",
+    "Enzymes of saliva",
+    "Platelets",
+    "Nephrons"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q178",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L5: Controlling Processes",
+   "difficulty": "easy",
+   "q": "Which organ detects light?",
+   "choices": [
+    "Eye",
+    "Ear",
+    "Nose",
+    "Tongue"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q179",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L5: Controlling Processes",
+   "difficulty": "easy",
+   "q": "Which organ helps with balance?",
+   "choices": [
+    "Inner ear",
+    "Tongue",
+    "Liver",
+    "Skin of the hand"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q180",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L5: Controlling Processes",
+   "difficulty": "easy",
+   "q": "What is a quick automatic response?",
+   "choices": [
+    "Reflex",
+    "Habit",
+    "Lesson",
+    "Digestion"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q181",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L5: Controlling Processes",
+   "difficulty": "medium",
+   "q": "What is the gap between neurons called?",
+   "choices": [
+    "Synapse",
+    "Villus",
+    "Alveolus",
+    "Marrow"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q182",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L5: Controlling Processes",
+   "difficulty": "medium",
+   "q": "Which brain part helps coordinate balance?",
+   "choices": [
+    "Cerebellum",
+    "Cerebrum",
+    "Brain stem only",
+    "Spinal fluid"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q183",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L5: Controlling Processes",
+   "difficulty": "medium",
+   "q": "Which brain part handles thinking and memory?",
+   "choices": [
+    "Cerebrum",
+    "Cerebellum",
+    "Brain stem",
+    "Spinal cord"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q184",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L5: Controlling Processes",
+   "difficulty": "medium",
+   "q": "Which part controls breathing automatically?",
+   "choices": [
+    "Brain stem",
+    "Cerebrum",
+    "Eye",
+    "Pituitary"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q185",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L5: Controlling Processes",
+   "difficulty": "medium",
+   "q": "Which gland releases adrenaline?",
+   "choices": [
+    "Adrenal",
+    "Salivary",
+    "Sweat",
+    "Tear"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q186",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L5: Controlling Processes",
+   "difficulty": "hard",
+   "q": "Which neurons carry signals to the brain or spinal cord?",
+   "choices": [
+    "Sensory",
+    "Motor",
+    "Muscle",
+    "Blood"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q187",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L5: Controlling Processes",
+   "difficulty": "hard",
+   "q": "Which neurons carry signals to muscles?",
+   "choices": [
+    "Motor",
+    "Sensory",
+    "Receptor cells of the eye",
+    "Red cells"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q188",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L5: Controlling Processes",
+   "difficulty": "hard",
+   "q": "What is negative feedback?",
+   "choices": [
+    "A response that reverses a change",
+    "A response that keeps increasing change",
+    "A lack of signals",
+    "A broken nerve"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q189",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L5: Controlling Processes",
+   "difficulty": "hard",
+   "q": "How do nerve signals compare with most hormone effects?",
+   "choices": [
+    "Faster and shorter lasting",
+    "Slower and longer lasting",
+    "Exactly the same",
+    "Carried only by blood"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q190",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Body Systems",
+   "lesson": "L5: Controlling Processes",
+   "difficulty": "hard",
+   "q": "When blood sugar falls, which hormone raises it?",
+   "choices": [
+    "Glucagon",
+    "Insulin",
+    "Melatonin",
+    "Thyroxine"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "body"
+  },
+  {
+   "id": "g7_q191",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Reproduction and Growth",
+   "lesson": "L1: Patterns of Reproduction",
+   "difficulty": "easy",
+   "q": "What is a female sex cell?",
+   "choices": [
+    "Egg",
+    "Sperm",
+    "Spore",
+    "Bud"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q192",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Reproduction and Growth",
+   "lesson": "L1: Patterns of Reproduction",
+   "difficulty": "easy",
+   "q": "What carries genetic information?",
+   "choices": [
+    "DNA",
+    "Water",
+    "Starch",
+    "Salt"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q193",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Reproduction and Growth",
+   "lesson": "L1: Patterns of Reproduction",
+   "difficulty": "easy",
+   "q": "Which reproduces by budding?",
+   "choices": [
+    "Hydra",
+    "Dog",
+    "Frog",
+    "Eagle"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q194",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Reproduction and Growth",
+   "lesson": "L1: Patterns of Reproduction",
+   "difficulty": "easy",
+   "q": "What is passing traits from parents to offspring?",
+   "choices": [
+    "Heredity",
+    "Digestion",
+    "Migration",
+    "Erosion"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q195",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Reproduction and Growth",
+   "lesson": "L1: Patterns of Reproduction",
+   "difficulty": "easy",
+   "q": "What is a male sex cell?",
+   "choices": [
+    "Sperm",
+    "Egg",
+    "Zygote",
+    "Seed"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q196",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Reproduction and Growth",
+   "lesson": "L1: Patterns of Reproduction",
+   "difficulty": "medium",
+   "q": "What is a section of DNA coding a trait?",
+   "choices": [
+    "Gene",
+    "Cell wall",
+    "Enzyme",
+    "Organ"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q197",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Reproduction and Growth",
+   "lesson": "L1: Patterns of Reproduction",
+   "difficulty": "medium",
+   "q": "What are different forms of a gene?",
+   "choices": [
+    "Alleles",
+    "Zygotes",
+    "Gametes",
+    "Spores"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q198",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Reproduction and Growth",
+   "lesson": "L1: Patterns of Reproduction",
+   "difficulty": "medium",
+   "q": "What is one organism splitting into two?",
+   "choices": [
+    "Binary fission",
+    "Pollination",
+    "Fertilization",
+    "Grafting"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q199",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Reproduction and Growth",
+   "lesson": "L1: Patterns of Reproduction",
+   "difficulty": "medium",
+   "q": "What is the first cell after fertilization?",
+   "choices": [
+    "Zygote",
+    "Embryo sac",
+    "Gamete",
+    "Bud"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q200",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Reproduction and Growth",
+   "lesson": "L1: Patterns of Reproduction",
+   "difficulty": "medium",
+   "q": "What is an organism's visible trait called?",
+   "choices": [
+    "Phenotype",
+    "Genotype",
+    "Allele pair",
+    "Chromosome"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q201",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Reproduction and Growth",
+   "lesson": "L1: Patterns of Reproduction",
+   "difficulty": "hard",
+   "q": "Which genotype is heterozygous?",
+   "choices": [
+    "Bb",
+    "BB",
+    "bb",
+    "B only"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q202",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Reproduction and Growth",
+   "lesson": "L1: Patterns of Reproduction",
+   "difficulty": "hard",
+   "q": "Two Bb parents cross. What fraction of offspring is expected to be bb?",
+   "choices": [
+    "1/4",
+    "1/2",
+    "3/4",
+    "None"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q203",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Reproduction and Growth",
+   "lesson": "L1: Patterns of Reproduction",
+   "difficulty": "hard",
+   "q": "A BB and bb cross gives which offspring genotype?",
+   "choices": [
+    "All Bb",
+    "All BB",
+    "All bb",
+    "Half BB, half bb"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q204",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Reproduction and Growth",
+   "lesson": "L1: Patterns of Reproduction",
+   "difficulty": "hard",
+   "q": "Why may asexual reproduction be risky when conditions change?",
+   "choices": [
+    "Offspring share the same weaknesses",
+    "It needs two parents",
+    "It is always slow",
+    "Offspring vary too much"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q205",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Reproduction and Growth",
+   "lesson": "L1: Patterns of Reproduction",
+   "difficulty": "hard",
+   "q": "How many of a parent's chromosomes does a gamete usually carry?",
+   "choices": [
+    "Half",
+    "Double",
+    "All",
+    "None"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q206",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Reproduction and Growth",
+   "lesson": "L2: Plant Structures and Reproduction",
+   "difficulty": "easy",
+   "q": "Which part is often colorful and attracts insects?",
+   "choices": [
+    "Petal",
+    "Root",
+    "Stem",
+    "Sepal only"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q207",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Reproduction and Growth",
+   "lesson": "L2: Plant Structures and Reproduction",
+   "difficulty": "easy",
+   "q": "What protects a flower bud?",
+   "choices": [
+    "Sepals",
+    "Anthers",
+    "Ovules",
+    "Seeds"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q208",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Reproduction and Growth",
+   "lesson": "L2: Plant Structures and Reproduction",
+   "difficulty": "easy",
+   "q": "What receives pollen?",
+   "choices": [
+    "Stigma",
+    "Anther",
+    "Root hair",
+    "Petal"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q209",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Reproduction and Growth",
+   "lesson": "L2: Plant Structures and Reproduction",
+   "difficulty": "easy",
+   "q": "What does a fruit usually contain?",
+   "choices": [
+    "Seeds",
+    "Pollen only",
+    "Spores",
+    "Roots"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q210",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Reproduction and Growth",
+   "lesson": "L2: Plant Structures and Reproduction",
+   "difficulty": "easy",
+   "q": "Which plants make cones?",
+   "choices": [
+    "Conifers",
+    "Mosses",
+    "Ferns",
+    "Grasses"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q211",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Reproduction and Growth",
+   "lesson": "L2: Plant Structures and Reproduction",
+   "difficulty": "medium",
+   "q": "What is the female part of a flower?",
+   "choices": [
+    "Pistil",
+    "Stamen",
+    "Sepal",
+    "Stem"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q212",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Reproduction and Growth",
+   "lesson": "L2: Plant Structures and Reproduction",
+   "difficulty": "medium",
+   "q": "What is the male part of a flower?",
+   "choices": [
+    "Stamen",
+    "Pistil",
+    "Ovary",
+    "Stigma"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q213",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Reproduction and Growth",
+   "lesson": "L2: Plant Structures and Reproduction",
+   "difficulty": "medium",
+   "q": "What becomes a seed after fertilization?",
+   "choices": [
+    "Ovule",
+    "Anther",
+    "Petal",
+    "Sepal"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q214",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Reproduction and Growth",
+   "lesson": "L2: Plant Structures and Reproduction",
+   "difficulty": "medium",
+   "q": "Which helps spread seeds?",
+   "choices": [
+    "Wind",
+    "Darkness",
+    "Gravel color",
+    "Silence"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q215",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Reproduction and Growth",
+   "lesson": "L2: Plant Structures and Reproduction",
+   "difficulty": "medium",
+   "q": "What feeds a young plant inside a seed?",
+   "choices": [
+    "Stored food",
+    "Pollen",
+    "Petals",
+    "Soil bacteria only"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q216",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Reproduction and Growth",
+   "lesson": "L2: Plant Structures and Reproduction",
+   "difficulty": "hard",
+   "q": "What joins the stigma to the ovary?",
+   "choices": [
+    "Style",
+    "Filament",
+    "Sepal",
+    "Root"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q217",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Reproduction and Growth",
+   "lesson": "L2: Plant Structures and Reproduction",
+   "difficulty": "hard",
+   "q": "Which holds up the anther?",
+   "choices": [
+    "Filament",
+    "Style",
+    "Ovule",
+    "Stigma"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q218",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Reproduction and Growth",
+   "lesson": "L2: Plant Structures and Reproduction",
+   "difficulty": "hard",
+   "q": "Which flower is most likely wind pollinated?",
+   "choices": [
+    "Small, dull, with much light pollen",
+    "Bright with sweet nectar",
+    "Strongly scented and red",
+    "Large with sticky pollen"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q219",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Reproduction and Growth",
+   "lesson": "L2: Plant Structures and Reproduction",
+   "difficulty": "hard",
+   "q": "Which is asexual plant reproduction?",
+   "choices": [
+    "A new plant from a runner",
+    "A seed after pollination",
+    "A cone's seed",
+    "A fruit's seed"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q220",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Reproduction and Growth",
+   "lesson": "L2: Plant Structures and Reproduction",
+   "difficulty": "hard",
+   "q": "Which three things commonly help seeds germinate?",
+   "choices": [
+    "Water, oxygen and warmth",
+    "Pollen, petals and light",
+    "Salt, ice and dark",
+    "Nectar, bees and wind"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q221",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Reproduction and Growth",
+   "lesson": "L3: Animal Behaviors for Reproduction",
+   "difficulty": "easy",
+   "q": "What is an organism's action in response to surroundings?",
+   "choices": [
+    "Behavior",
+    "Tissue",
+    "Gene",
+    "Climate"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q222",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Reproduction and Growth",
+   "lesson": "L3: Animal Behaviors for Reproduction",
+   "difficulty": "easy",
+   "q": "Why do many animals build nests?",
+   "choices": [
+    "To protect eggs or young",
+    "To make food from light",
+    "To stop growing",
+    "To change genes"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q223",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Reproduction and Growth",
+   "lesson": "L3: Animal Behaviors for Reproduction",
+   "difficulty": "easy",
+   "q": "What do mammals feed their young?",
+   "choices": [
+    "Milk",
+    "Pollen",
+    "Spores",
+    "Sap"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q224",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Reproduction and Growth",
+   "lesson": "L3: Animal Behaviors for Reproduction",
+   "difficulty": "easy",
+   "q": "Which animal usually lays eggs?",
+   "choices": [
+    "Bird",
+    "Dog",
+    "Cow",
+    "Cat"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q225",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Reproduction and Growth",
+   "lesson": "L3: Animal Behaviors for Reproduction",
+   "difficulty": "easy",
+   "q": "What is a mating display?",
+   "choices": [
+    "Behavior to attract a mate",
+    "A way to digest",
+    "A kind of sleep",
+    "A body cell"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q226",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Reproduction and Growth",
+   "lesson": "L3: Animal Behaviors for Reproduction",
+   "difficulty": "medium",
+   "q": "Which animals carry young in a pouch?",
+   "choices": [
+    "Marsupials",
+    "Reptiles",
+    "Fish",
+    "Insects"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q227",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Reproduction and Growth",
+   "lesson": "L3: Animal Behaviors for Reproduction",
+   "difficulty": "medium",
+   "q": "What is internal fertilization?",
+   "choices": [
+    "Egg and sperm join inside the body",
+    "They join in open water",
+    "No sperm is used",
+    "A bud forms"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q228",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Reproduction and Growth",
+   "lesson": "L3: Animal Behaviors for Reproduction",
+   "difficulty": "medium",
+   "q": "Where is external fertilization common?",
+   "choices": [
+    "In water",
+    "In deserts",
+    "In the air",
+    "Underground rock"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q229",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Reproduction and Growth",
+   "lesson": "L3: Animal Behaviors for Reproduction",
+   "difficulty": "medium",
+   "q": "What is learned by watching and practice?",
+   "choices": [
+    "Learned behavior",
+    "Instinct",
+    "Inherited color",
+    "Reflex"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q230",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Reproduction and Growth",
+   "lesson": "L3: Animal Behaviors for Reproduction",
+   "difficulty": "medium",
+   "q": "Why might male deer clash antlers?",
+   "choices": [
+    "To compete for mates",
+    "To make milk",
+    "To lay eggs",
+    "To pollinate"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q231",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Reproduction and Growth",
+   "lesson": "L3: Animal Behaviors for Reproduction",
+   "difficulty": "hard",
+   "q": "Which care gives young the best protection?",
+   "choices": [
+    "A parent guarding and feeding them",
+    "Leaving eggs adrift",
+    "Laying and leaving at once",
+    "No nest at all"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q232",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Reproduction and Growth",
+   "lesson": "L3: Animal Behaviors for Reproduction",
+   "difficulty": "hard",
+   "q": "What is a trade-off of much parental care?",
+   "choices": [
+    "Fewer offspring can be raised",
+    "Young never survive",
+    "Parents need no energy",
+    "More eggs are always laid"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q233",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Reproduction and Growth",
+   "lesson": "L3: Animal Behaviors for Reproduction",
+   "difficulty": "hard",
+   "q": "Why can courtship dances help a species?",
+   "choices": [
+    "They help mates recognize each other",
+    "They change DNA instantly",
+    "They replace fertilization",
+    "They stop competition forever"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q234",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Reproduction and Growth",
+   "lesson": "L3: Animal Behaviors for Reproduction",
+   "difficulty": "hard",
+   "q": "A newly hatched sea turtle heads to the sea untaught. This is what?",
+   "choices": [
+    "Instinct",
+    "Learning",
+    "Imitation",
+    "Training"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q235",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Reproduction and Growth",
+   "lesson": "L3: Animal Behaviors for Reproduction",
+   "difficulty": "hard",
+   "q": "How can bright feathers be costly to a male bird?",
+   "choices": [
+    "Predators may spot him more easily",
+    "They stop him eating forever",
+    "They remove his genes",
+    "They prevent all mating"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q236",
+   "unit": "2nd Trimester",
+   "module": "Topic (4): Ecosystems",
+   "lesson": "L1: Living Things and the Environment",
+   "difficulty": "easy",
+   "q": "Which is a biotic factor?",
+   "choices": [
+    "Bacteria",
+    "Rock",
+    "Temperature",
+    "Water"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q237",
+   "unit": "2nd Trimester",
+   "module": "Topic (4): Ecosystems",
+   "lesson": "L1: Living Things and the Environment",
+   "difficulty": "easy",
+   "q": "What do organisms get from their habitat?",
+   "choices": [
+    "Food, water and shelter",
+    "Only sunlight",
+    "Nothing",
+    "Only rocks"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q238",
+   "unit": "2nd Trimester",
+   "module": "Topic (4): Ecosystems",
+   "lesson": "L1: Living Things and the Environment",
+   "difficulty": "easy",
+   "q": "Which is an abiotic factor?",
+   "choices": [
+    "Soil minerals",
+    "Worms",
+    "Moss",
+    "Deer"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q239",
+   "unit": "2nd Trimester",
+   "module": "Topic (4): Ecosystems",
+   "lesson": "L1: Living Things and the Environment",
+   "difficulty": "easy",
+   "q": "What is the study of living things and environments?",
+   "choices": [
+    "Ecology",
+    "Geology",
+    "Astronomy",
+    "Optics"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q240",
+   "unit": "2nd Trimester",
+   "module": "Topic (4): Ecosystems",
+   "lesson": "L1: Living Things and the Environment",
+   "difficulty": "easy",
+   "q": "Which is a population?",
+   "choices": [
+    "All the frogs of one species in a pond",
+    "A pond's frogs and fish",
+    "A rock and a frog",
+    "All life on Earth"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q241",
+   "unit": "2nd Trimester",
+   "module": "Topic (4): Ecosystems",
+   "lesson": "L1: Living Things and the Environment",
+   "difficulty": "medium",
+   "q": "What is the number of individuals per area?",
+   "choices": [
+    "Population density",
+    "Birth rate",
+    "Habitat",
+    "Niche"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q242",
+   "unit": "2nd Trimester",
+   "module": "Topic (4): Ecosystems",
+   "lesson": "L1: Living Things and the Environment",
+   "difficulty": "medium",
+   "q": "What limits a population's growth?",
+   "choices": [
+    "Limiting factor",
+    "Food web arrow",
+    "Trait",
+    "Gene"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q243",
+   "unit": "2nd Trimester",
+   "module": "Topic (4): Ecosystems",
+   "lesson": "L1: Living Things and the Environment",
+   "difficulty": "medium",
+   "q": "What is leaving a population called?",
+   "choices": [
+    "Emigration",
+    "Immigration",
+    "Birth",
+    "Succession"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q244",
+   "unit": "2nd Trimester",
+   "module": "Topic (4): Ecosystems",
+   "lesson": "L1: Living Things and the Environment",
+   "difficulty": "medium",
+   "q": "What is moving into a population called?",
+   "choices": [
+    "Immigration",
+    "Emigration",
+    "Death",
+    "Pollination"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q245",
+   "unit": "2nd Trimester",
+   "module": "Topic (4): Ecosystems",
+   "lesson": "L1: Living Things and the Environment",
+   "difficulty": "medium",
+   "q": "What is the largest number an area can support?",
+   "choices": [
+    "Carrying capacity",
+    "Density",
+    "Community",
+    "Range of tolerance only"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q246",
+   "unit": "2nd Trimester",
+   "module": "Topic (4): Ecosystems",
+   "lesson": "L1: Living Things and the Environment",
+   "difficulty": "hard",
+   "q": "20 deer live on 5 square km. What is the density?",
+   "choices": [
+    "4 per square km",
+    "100 per square km",
+    "15 per square km",
+    "25 per square km"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q247",
+   "unit": "2nd Trimester",
+   "module": "Topic (4): Ecosystems",
+   "lesson": "L1: Living Things and the Environment",
+   "difficulty": "hard",
+   "q": "A population has 8 births and 3 deaths, no movement. Its change is what?",
+   "choices": [
+    "+5",
+    "+11",
+    "\u22125",
+    "+24"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q248",
+   "unit": "2nd Trimester",
+   "module": "Topic (4): Ecosystems",
+   "lesson": "L1: Living Things and the Environment",
+   "difficulty": "hard",
+   "q": "What is an organism's role and way of living?",
+   "choices": [
+    "Niche",
+    "Habitat",
+    "Biome",
+    "Density"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q249",
+   "unit": "2nd Trimester",
+   "module": "Topic (4): Ecosystems",
+   "lesson": "L1: Living Things and the Environment",
+   "difficulty": "hard",
+   "q": "Which most likely limits plants on a dim forest floor?",
+   "choices": [
+    "Light",
+    "Gravity",
+    "Nitrogen gas in air",
+    "Sound"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q250",
+   "unit": "2nd Trimester",
+   "module": "Topic (4): Ecosystems",
+   "lesson": "L1: Living Things and the Environment",
+   "difficulty": "hard",
+   "q": "What usually happens when a population exceeds carrying capacity?",
+   "choices": [
+    "It declines",
+    "It grows forever",
+    "Resources increase",
+    "Nothing changes"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q251",
+   "unit": "2nd Trimester",
+   "module": "Topic (4): Ecosystems",
+   "lesson": "L2: Energy Flow in Ecosystems",
+   "difficulty": "easy",
+   "q": "What is the first source of energy in most ecosystems?",
+   "choices": [
+    "Sun",
+    "Soil",
+    "Wind",
+    "Rocks"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q252",
+   "unit": "2nd Trimester",
+   "module": "Topic (4): Ecosystems",
+   "lesson": "L2: Energy Flow in Ecosystems",
+   "difficulty": "easy",
+   "q": "Which is a producer?",
+   "choices": [
+    "Grass",
+    "Hawk",
+    "Mushroom",
+    "Rabbit"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q253",
+   "unit": "2nd Trimester",
+   "module": "Topic (4): Ecosystems",
+   "lesson": "L2: Energy Flow in Ecosystems",
+   "difficulty": "easy",
+   "q": "What eats both plants and animals?",
+   "choices": [
+    "Omnivore",
+    "Herbivore",
+    "Carnivore",
+    "Producer"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q254",
+   "unit": "2nd Trimester",
+   "module": "Topic (4): Ecosystems",
+   "lesson": "L2: Energy Flow in Ecosystems",
+   "difficulty": "easy",
+   "q": "Which is a decomposer?",
+   "choices": [
+    "Fungus",
+    "Lion",
+    "Fern",
+    "Sheep"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q255",
+   "unit": "2nd Trimester",
+   "module": "Topic (4): Ecosystems",
+   "lesson": "L2: Energy Flow in Ecosystems",
+   "difficulty": "easy",
+   "q": "What is a chain showing who eats whom?",
+   "choices": [
+    "Food chain",
+    "Water cycle",
+    "Life cycle",
+    "Rock cycle"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q256",
+   "unit": "2nd Trimester",
+   "module": "Topic (4): Ecosystems",
+   "lesson": "L2: Energy Flow in Ecosystems",
+   "difficulty": "medium",
+   "q": "What eats only meat?",
+   "choices": [
+    "Carnivore",
+    "Herbivore",
+    "Producer",
+    "Omnivore"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q257",
+   "unit": "2nd Trimester",
+   "module": "Topic (4): Ecosystems",
+   "lesson": "L2: Energy Flow in Ecosystems",
+   "difficulty": "medium",
+   "q": "What is an animal eating a producer?",
+   "choices": [
+    "Primary consumer",
+    "Secondary consumer",
+    "Decomposer",
+    "Producer"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q258",
+   "unit": "2nd Trimester",
+   "module": "Topic (4): Ecosystems",
+   "lesson": "L2: Energy Flow in Ecosystems",
+   "difficulty": "medium",
+   "q": "What eats dead animals it did not kill?",
+   "choices": [
+    "Scavenger",
+    "Producer",
+    "Parasite",
+    "Pollinator"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q259",
+   "unit": "2nd Trimester",
+   "module": "Topic (4): Ecosystems",
+   "lesson": "L2: Energy Flow in Ecosystems",
+   "difficulty": "medium",
+   "q": "Which level holds the most energy?",
+   "choices": [
+    "Producers",
+    "Top predators",
+    "Secondary consumers",
+    "Primary consumers"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q260",
+   "unit": "2nd Trimester",
+   "module": "Topic (4): Ecosystems",
+   "lesson": "L2: Energy Flow in Ecosystems",
+   "difficulty": "medium",
+   "q": "What diagram shows energy at each feeding level?",
+   "choices": [
+    "Energy pyramid",
+    "Pie recipe",
+    "Punnett square",
+    "Map"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q261",
+   "unit": "2nd Trimester",
+   "module": "Topic (4): Ecosystems",
+   "lesson": "L2: Energy Flow in Ecosystems",
+   "difficulty": "hard",
+   "q": "In grass, grasshopper, frog, snake, which is the secondary consumer?",
+   "choices": [
+    "Frog",
+    "Grass",
+    "Grasshopper",
+    "Snake"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q262",
+   "unit": "2nd Trimester",
+   "module": "Topic (4): Ecosystems",
+   "lesson": "L2: Energy Flow in Ecosystems",
+   "difficulty": "hard",
+   "q": "Where does much energy go between levels?",
+   "choices": [
+    "Life activities and heat",
+    "Back to the Sun as light",
+    "It becomes new mass only",
+    "It is destroyed"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q263",
+   "unit": "2nd Trimester",
+   "module": "Topic (4): Ecosystems",
+   "lesson": "L2: Energy Flow in Ecosystems",
+   "difficulty": "hard",
+   "q": "Why are there usually few top predators?",
+   "choices": [
+    "Little energy reaches that level",
+    "They never eat",
+    "They make their own food",
+    "Producers avoid them"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q264",
+   "unit": "2nd Trimester",
+   "module": "Topic (4): Ecosystems",
+   "lesson": "L2: Energy Flow in Ecosystems",
+   "difficulty": "hard",
+   "q": "If producers hold 5000 units, about how much reaches primary consumers?",
+   "choices": [
+    "500 units",
+    "50 units",
+    "2500 units",
+    "5000 units"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q265",
+   "unit": "2nd Trimester",
+   "module": "Topic (4): Ecosystems",
+   "lesson": "L2: Energy Flow in Ecosystems",
+   "difficulty": "hard",
+   "q": "Removing decomposers would mainly cause what?",
+   "choices": [
+    "Nutrients stay locked in dead matter",
+    "Plants get more nutrients",
+    "The Sun dims",
+    "Energy is recycled faster"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q266",
+   "unit": "2nd Trimester",
+   "module": "Topic (4): Ecosystems",
+   "lesson": "L3: Cycles of Matter",
+   "difficulty": "easy",
+   "q": "What is water vapor turning to droplets?",
+   "choices": [
+    "Condensation",
+    "Evaporation",
+    "Melting",
+    "Infiltration"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q267",
+   "unit": "2nd Trimester",
+   "module": "Topic (4): Ecosystems",
+   "lesson": "L3: Cycles of Matter",
+   "difficulty": "easy",
+   "q": "What is rain or snow?",
+   "choices": [
+    "Precipitation",
+    "Transpiration",
+    "Respiration",
+    "Combustion"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q268",
+   "unit": "2nd Trimester",
+   "module": "Topic (4): Ecosystems",
+   "lesson": "L3: Cycles of Matter",
+   "difficulty": "easy",
+   "q": "What is the most common gas in air?",
+   "choices": [
+    "Nitrogen",
+    "Oxygen",
+    "Carbon dioxide",
+    "Argon"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q269",
+   "unit": "2nd Trimester",
+   "module": "Topic (4): Ecosystems",
+   "lesson": "L3: Cycles of Matter",
+   "difficulty": "easy",
+   "q": "Which gas do plants release in photosynthesis?",
+   "choices": [
+    "Oxygen",
+    "Methane",
+    "Nitrogen",
+    "Helium"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q270",
+   "unit": "2nd Trimester",
+   "module": "Topic (4): Ecosystems",
+   "lesson": "L3: Cycles of Matter",
+   "difficulty": "easy",
+   "q": "What breaks down dead matter?",
+   "choices": [
+    "Decomposers",
+    "Producers",
+    "Clouds",
+    "Minerals"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q271",
+   "unit": "2nd Trimester",
+   "module": "Topic (4): Ecosystems",
+   "lesson": "L3: Cycles of Matter",
+   "difficulty": "medium",
+   "q": "What is water soaking into the ground?",
+   "choices": [
+    "Infiltration",
+    "Runoff",
+    "Evaporation",
+    "Condensation"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q272",
+   "unit": "2nd Trimester",
+   "module": "Topic (4): Ecosystems",
+   "lesson": "L3: Cycles of Matter",
+   "difficulty": "medium",
+   "q": "What is water loss from leaves?",
+   "choices": [
+    "Transpiration",
+    "Precipitation",
+    "Fixation",
+    "Deposition"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q273",
+   "unit": "2nd Trimester",
+   "module": "Topic (4): Ecosystems",
+   "lesson": "L3: Cycles of Matter",
+   "difficulty": "medium",
+   "q": "Which releases long-stored carbon quickly?",
+   "choices": [
+    "Burning fossil fuels",
+    "Forming coal",
+    "Growing trees",
+    "Shells sinking"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q274",
+   "unit": "2nd Trimester",
+   "module": "Topic (4): Ecosystems",
+   "lesson": "L3: Cycles of Matter",
+   "difficulty": "medium",
+   "q": "Why do living things need nitrogen?",
+   "choices": [
+    "To build proteins",
+    "To make sunlight",
+    "To breathe it as fuel",
+    "To form rain"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q275",
+   "unit": "2nd Trimester",
+   "module": "Topic (4): Ecosystems",
+   "lesson": "L3: Cycles of Matter",
+   "difficulty": "medium",
+   "q": "Where is much carbon stored for millions of years?",
+   "choices": [
+    "Rocks and fossil fuels",
+    "Clouds",
+    "Animal breath",
+    "Lightning"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q276",
+   "unit": "2nd Trimester",
+   "module": "Topic (4): Ecosystems",
+   "lesson": "L3: Cycles of Matter",
+   "difficulty": "hard",
+   "q": "What returns nitrogen gas to the air?",
+   "choices": [
+    "Certain bacteria",
+    "Green leaves",
+    "Rainbows",
+    "Herbivores' teeth"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q277",
+   "unit": "2nd Trimester",
+   "module": "Topic (4): Ecosystems",
+   "lesson": "L3: Cycles of Matter",
+   "difficulty": "hard",
+   "q": "Which process moves carbon from producers to consumers?",
+   "choices": [
+    "Eating",
+    "Evaporation",
+    "Condensation",
+    "Infiltration"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q278",
+   "unit": "2nd Trimester",
+   "module": "Topic (4): Ecosystems",
+   "lesson": "L3: Cycles of Matter",
+   "difficulty": "hard",
+   "q": "How can cutting forests affect the carbon cycle?",
+   "choices": [
+    "Less carbon dioxide is taken from air",
+    "More is taken from air",
+    "Carbon is destroyed",
+    "Nothing changes"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q279",
+   "unit": "2nd Trimester",
+   "module": "Topic (4): Ecosystems",
+   "lesson": "L3: Cycles of Matter",
+   "difficulty": "hard",
+   "q": "Which pair moves oxygen and carbon in opposite directions?",
+   "choices": [
+    "Photosynthesis and respiration",
+    "Melting and freezing",
+    "Runoff and infiltration",
+    "Erosion and deposition"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q280",
+   "unit": "2nd Trimester",
+   "module": "Topic (4): Ecosystems",
+   "lesson": "L3: Cycles of Matter",
+   "difficulty": "hard",
+   "q": "What can extra fertilizer washing into a lake cause?",
+   "choices": [
+    "Algae blooms that lower oxygen",
+    "Clearer water forever",
+    "No plant growth",
+    "More rock formation"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q281",
+   "unit": "2nd Trimester",
+   "module": "Topic (5): Populations, Communities, and Ecosystems",
+   "lesson": "L1: Interactions in Ecosystems",
+   "difficulty": "easy",
+   "q": "An animal that is hunted is what?",
+   "choices": [
+    "Prey",
+    "Predator",
+    "Producer",
+    "Host"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q282",
+   "unit": "2nd Trimester",
+   "module": "Topic (5): Populations, Communities, and Ecosystems",
+   "lesson": "L1: Interactions in Ecosystems",
+   "difficulty": "easy",
+   "q": "What does a parasite live on or in?",
+   "choices": [
+    "Host",
+    "Prey rock",
+    "Niche",
+    "Biome"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q283",
+   "unit": "2nd Trimester",
+   "module": "Topic (5): Populations, Communities, and Ecosystems",
+   "lesson": "L1: Interactions in Ecosystems",
+   "difficulty": "easy",
+   "q": "Which is competition?",
+   "choices": [
+    "Two birds seeking one nest hole",
+    "A bee pollinating a flower",
+    "A flea on a cat",
+    "A hawk eating a mouse"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q284",
+   "unit": "2nd Trimester",
+   "module": "Topic (5): Populations, Communities, and Ecosystems",
+   "lesson": "L1: Interactions in Ecosystems",
+   "difficulty": "easy",
+   "q": "What is a close long-term relationship between species?",
+   "choices": [
+    "Symbiosis",
+    "Migration",
+    "Evaporation",
+    "Heredity"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q285",
+   "unit": "2nd Trimester",
+   "module": "Topic (5): Populations, Communities, and Ecosystems",
+   "lesson": "L1: Interactions in Ecosystems",
+   "difficulty": "easy",
+   "q": "What is an inherited trait that aids survival?",
+   "choices": [
+    "Adaptation",
+    "Injury",
+    "Habit of one day",
+    "Climate"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q286",
+   "unit": "2nd Trimester",
+   "module": "Topic (5): Populations, Communities, and Ecosystems",
+   "lesson": "L1: Interactions in Ecosystems",
+   "difficulty": "medium",
+   "q": "Which is predation?",
+   "choices": [
+    "An owl eating a mouse",
+    "Moss on a tree",
+    "Two plants sharing light",
+    "A bee gathering nectar"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q287",
+   "unit": "2nd Trimester",
+   "module": "Topic (5): Populations, Communities, and Ecosystems",
+   "lesson": "L1: Interactions in Ecosystems",
+   "difficulty": "medium",
+   "q": "Which is an adaptation against predators?",
+   "choices": [
+    "Camouflage",
+    "Being easy to see",
+    "Losing speed",
+    "Having no senses"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q288",
+   "unit": "2nd Trimester",
+   "module": "Topic (5): Populations, Communities, and Ecosystems",
+   "lesson": "L1: Interactions in Ecosystems",
+   "difficulty": "medium",
+   "q": "What is gradual change in a community over time?",
+   "choices": [
+    "Succession",
+    "Respiration",
+    "Condensation",
+    "Fertilization"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q289",
+   "unit": "2nd Trimester",
+   "module": "Topic (5): Populations, Communities, and Ecosystems",
+   "lesson": "L1: Interactions in Ecosystems",
+   "difficulty": "medium",
+   "q": "What are the first species on bare rock called?",
+   "choices": [
+    "Pioneer species",
+    "Top predators",
+    "Parasites",
+    "Scavengers"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q290",
+   "unit": "2nd Trimester",
+   "module": "Topic (5): Populations, Communities, and Ecosystems",
+   "lesson": "L1: Interactions in Ecosystems",
+   "difficulty": "medium",
+   "q": "A species many others depend on is called what?",
+   "choices": [
+    "Keystone species",
+    "Invasive species",
+    "Pioneer rock",
+    "Prey only"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q291",
+   "unit": "2nd Trimester",
+   "module": "Topic (5): Populations, Communities, and Ecosystems",
+   "lesson": "L1: Interactions in Ecosystems",
+   "difficulty": "hard",
+   "q": "Which succession starts where there is no soil?",
+   "choices": [
+    "Primary",
+    "Secondary",
+    "Final",
+    "Seasonal"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q292",
+   "unit": "2nd Trimester",
+   "module": "Topic (5): Populations, Communities, and Ecosystems",
+   "lesson": "L1: Interactions in Ecosystems",
+   "difficulty": "hard",
+   "q": "Which follows a fire that leaves the soil?",
+   "choices": [
+    "Secondary succession",
+    "Primary succession",
+    "No succession",
+    "Extinction only"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q293",
+   "unit": "2nd Trimester",
+   "module": "Topic (5): Populations, Communities, and Ecosystems",
+   "lesson": "L1: Interactions in Ecosystems",
+   "difficulty": "hard",
+   "q": "Why can an invasive species spread quickly?",
+   "choices": [
+    "It may lack natural predators there",
+    "It needs no resources",
+    "It cannot reproduce",
+    "It is always native"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q294",
+   "unit": "2nd Trimester",
+   "module": "Topic (5): Populations, Communities, and Ecosystems",
+   "lesson": "L1: Interactions in Ecosystems",
+   "difficulty": "hard",
+   "q": "If prey numbers fall sharply, predators will likely do what?",
+   "choices": [
+    "Decline",
+    "Increase at once",
+    "Become producers",
+    "Stay unaffected forever"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g7_q295",
+   "unit": "2nd Trimester",
+   "module": "Topic (5): Populations, Communities, and Ecosystems",
+   "lesson": "L1: Interactions in Ecosystems",
+   "difficulty": "hard",
+   "q": "What does high biodiversity usually help an ecosystem do?",
+   "choices": [
+    "Cope with change",
+    "Lose all food webs",
+    "Stop energy flow",
+    "End competition"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "plant_parts"
+  }
+ ]
+}
